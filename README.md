@@ -1,0 +1,2 @@
+# Tagesbericht
+Tägliche Chartanalysen
